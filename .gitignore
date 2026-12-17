@@ -1,15 +1,18 @@
-﻿# Python
-__pycache__/
-*.py[cod]
+﻿# Environment secrets
+.env
+.env.*
+!.env.example
 
-# Virtual environment
+# Python virtual environment
 .venv/
 
-# Environment variables
-.env
-
-# ChromaDB
+# Generated data
 data/chroma_db/
+reports/
+
+# Python cache
+__pycache__/
+*.py[cod]
 
 # Testing
 .pytest_cache/
@@ -18,3 +21,11 @@ htmlcov/
 
 # IDE
 .vscode/
+
+.git 
+
+# Java build artifacts
+target/
+.classpath
+.project
+.settings/

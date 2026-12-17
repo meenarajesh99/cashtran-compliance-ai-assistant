@@ -1,0 +1,1 @@
+"""CashTran Compliance AI Assistant application."""

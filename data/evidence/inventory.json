@@ -1,0 +1,602 @@
+[
+    {
+        "source_path": "pom.xml",
+        "evidence_path": "configuration\\pom.xml",
+        "category": "configuration",
+        "sha256": "b031cc24e0cfeefbbfd7d74d252ce851e9c25bdae3a5d6d2a4dc98e66acd68f0",
+        "file_size_bytes": 8069,
+        "collected_at": "2026-12-17T20:42:33.533276+00:00"
+    },
+    {
+        "source_path": ".mvn\\wrapper\\maven-wrapper.properties",
+        "evidence_path": "configuration\\.mvn\\wrapper\\maven-wrapper.properties",
+        "category": "configuration",
+        "sha256": "a11ad343871c9b3f676f874d6e23b40537a3b7f7681ed92603aefd67f14eb855",
+        "file_size_bytes": 222,
+        "collected_at": "2026-12-17T20:42:33.538276+00:00"
+    },
+    {
+        "source_path": ".mvn\\wrapper\\MavenWrapperDownloader.java",
+        "evidence_path": "source_code\\.mvn\\wrapper\\MavenWrapperDownloader.java",
+        "category": "source_code",
+        "sha256": "01986f2ccc006d66adeab6b95034bdd25d2dc2df5f22f3a5c44c79eef2d44374",
+        "file_size_bytes": 5035,
+        "collected_at": "2026-12-17T20:42:33.547276+00:00"
+    },
+    {
+        "source_path": "src\\main\\resources\\application-docker.properties",
+        "evidence_path": "configuration\\src\\main\\resources\\application-docker.properties",
+        "category": "configuration",
+        "sha256": "2511aebf68b2bf59e76c66f003e5d77de26b756f4e0cd94ade0c961972ab3725",
+        "file_size_bytes": 1235,
+        "collected_at": "2026-12-17T20:42:33.552276+00:00"
+    },
+    {
+        "source_path": "src\\main\\resources\\application-neon.properties",
+        "evidence_path": "configuration\\src\\main\\resources\\application-neon.properties",
+        "category": "configuration",
+        "sha256": "f30fe5aa8bc612a79f6218d45eb1a8e1da86bd461392c8f2dd2f232f091a3940",
+        "file_size_bytes": 1799,
+        "collected_at": "2026-12-17T20:42:33.559276+00:00"
+    },
+    {
+        "source_path": "src\\main\\resources\\application-prod.properties",
+        "evidence_path": "configuration\\src\\main\\resources\\application-prod.properties",
+        "category": "configuration",
+        "sha256": "17a2aa4983ec6b60fd5af230be9a372e1cfafce771cf23d5c36658c17c482c0c",
+        "file_size_bytes": 2067,
+        "collected_at": "2026-12-17T20:42:33.564276+00:00"
+    },
+    {
+        "source_path": "src\\main\\resources\\application.properties",
+        "evidence_path": "configuration\\src\\main\\resources\\application.properties",
+        "category": "configuration",
+        "sha256": "460a39fc2762f552f9f7c00c5175d81f527553927a547d928df6c238482a2da8",
+        "file_size_bytes": 4099,
+        "collected_at": "2026-12-17T20:42:33.571276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\CashtranApplication.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\CashtranApplication.java",
+        "category": "source_code",
+        "sha256": "0a120c6fa35675187a96aab44d4115ae7332a32cd83df09428f8a999be06d0e9",
+        "file_size_bytes": 422,
+        "collected_at": "2026-12-17T20:42:33.578278+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\config\\SwaggerConfig.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\config\\SwaggerConfig.java",
+        "category": "source_code",
+        "sha256": "404315e0f243dd96faadb4750c54cc48fc362538797e0d63e2ae33f8f7c2f34f",
+        "file_size_bytes": 888,
+        "collected_at": "2026-12-17T20:42:33.579277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\config\\WebSecurityConfig.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\config\\WebSecurityConfig.java",
+        "category": "source_code",
+        "sha256": "da8c4787886487cb6a8e65ccb48d9e5e6ef3fca2f1d2a5b6942bd35acf967a82",
+        "file_size_bytes": 5783,
+        "collected_at": "2026-12-17T20:42:33.589277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\controller\\AppController.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\controller\\AppController.java",
+        "category": "source_code",
+        "sha256": "e90cf20a5c727216300bea867b71e09fbe5245eed5069174cf9d299a413ef8f0",
+        "file_size_bytes": 8548,
+        "collected_at": "2026-12-17T20:42:33.598276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\controller\\AuthenticationController.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\controller\\AuthenticationController.java",
+        "category": "source_code",
+        "sha256": "0af9135a48f7fd3522562531fa428b70e05934bf0c80cd5b7a5cf00d98ffded1",
+        "file_size_bytes": 7615,
+        "collected_at": "2026-12-17T20:42:33.607276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\controller\\ErrorResponse.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\controller\\ErrorResponse.java",
+        "category": "source_code",
+        "sha256": "36f8931b15a38f9dd72c52f276d3c5a033a1a974bf8f921119f4446bf44ff449",
+        "file_size_bytes": 2356,
+        "collected_at": "2026-12-17T20:42:33.608278+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\controller\\GlobalExceptionHandler.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\controller\\GlobalExceptionHandler.java",
+        "category": "source_code",
+        "sha256": "f5027b138ed75f511fefab0a66bd3a613793852eb4c4cda0e1a575880dfe196f",
+        "file_size_bytes": 5489,
+        "collected_at": "2026-12-17T20:42:33.609276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\controller\\RootController.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\controller\\RootController.java",
+        "category": "source_code",
+        "sha256": "b675170966b2df78cbc9b0f39a5c76ee49b258f36e0ac12a89c61d3de377ef1c",
+        "file_size_bytes": 357,
+        "collected_at": "2026-12-17T20:42:33.615276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\ForgotPasswordRequestDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\ForgotPasswordRequestDTO.java",
+        "category": "source_code",
+        "sha256": "7aa502b7c2124cb2fb65d596bd5732eccf105063e9fced7174d783ea59ae721f",
+        "file_size_bytes": 353,
+        "collected_at": "2026-12-17T20:42:33.615276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\LoginDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\LoginDTO.java",
+        "category": "source_code",
+        "sha256": "a4215ac0f7adae73ec97b17f5d2d69faddba30f4198d01d16eea09b4010b11dc",
+        "file_size_bytes": 708,
+        "collected_at": "2026-12-17T20:42:33.622276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\LoginResponseDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\LoginResponseDTO.java",
+        "category": "source_code",
+        "sha256": "4b35dcea3b8420c8cd8f81ec3cb1a78091c332889d6bf758ad10877dc80d419e",
+        "file_size_bytes": 708,
+        "collected_at": "2026-12-17T20:42:33.629276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\LoginResultDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\LoginResultDTO.java",
+        "category": "source_code",
+        "sha256": "d33e589a004060d62f381786db9be4fb204a44525c3b8c8f7d1c5f0db91b4ea8",
+        "file_size_bytes": 549,
+        "collected_at": "2026-12-17T20:42:33.635276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\MfaEnrollmentRequest.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\MfaEnrollmentRequest.java",
+        "category": "source_code",
+        "sha256": "7c1c7c528b2262f96bcb132cb1d0c9fd6923dcebaad5b036b8dd4dd50ca40e7e",
+        "file_size_bytes": 638,
+        "collected_at": "2026-12-17T20:42:33.641276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\MfaLoginRequest.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\MfaLoginRequest.java",
+        "category": "source_code",
+        "sha256": "f69ca7243d0c3ec8279174f56c9fc89f578f78a51b3f2e62e2a33a6a478ba1e0",
+        "file_size_bytes": 591,
+        "collected_at": "2026-12-17T20:42:33.647277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\RegisterUserDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\RegisterUserDTO.java",
+        "category": "source_code",
+        "sha256": "f21284a0222f4440c6be95d495a454ad67c3d02c98287bbe41268215abe9fd8f",
+        "file_size_bytes": 861,
+        "collected_at": "2026-12-17T20:42:33.654278+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\RegistrationResponseDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\RegistrationResponseDTO.java",
+        "category": "source_code",
+        "sha256": "d98400772a07ddbef24f341afdd34ee42bd2d7e219f1039de023210f51f4ae50",
+        "file_size_bytes": 1478,
+        "collected_at": "2026-12-17T20:42:33.663273+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\ResetPasswordRequestDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\ResetPasswordRequestDTO.java",
+        "category": "source_code",
+        "sha256": "765c767932fdf8f6b775af0954ebfe43d73a283f1c44ad5288ba25d0ff45b325",
+        "file_size_bytes": 606,
+        "collected_at": "2026-12-17T20:42:33.672278+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\TransferDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\TransferDTO.java",
+        "category": "source_code",
+        "sha256": "b22b539ab66433a6f2ad0fbe7ab2dd64cea671ff0048289af21c9a0b41d7260c",
+        "file_size_bytes": 740,
+        "collected_at": "2026-12-17T20:42:33.680280+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\TransferResponseDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\TransferResponseDTO.java",
+        "category": "source_code",
+        "sha256": "6a37172c3075934860912b036a3f05c13ec2556ef70556235b0c6d497b9139f5",
+        "file_size_bytes": 2673,
+        "collected_at": "2026-12-17T20:42:33.681284+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\UpdateEmailDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\UpdateEmailDTO.java",
+        "category": "source_code",
+        "sha256": "e93987bcfdd4a83af285953eaf21f908860c8578a1cb51b803076d1223d3be45",
+        "file_size_bytes": 462,
+        "collected_at": "2026-12-17T20:42:33.681284+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\dto\\UserResponseDTO.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\dto\\UserResponseDTO.java",
+        "category": "source_code",
+        "sha256": "f994b293617d39ef69150682e4c3aabe575c0701bdec46aa509663b3ad3bf1b2",
+        "file_size_bytes": 1397,
+        "collected_at": "2026-12-17T20:42:33.682278+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\exception\\EmailAlreadyRegisteredException.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\exception\\EmailAlreadyRegisteredException.java",
+        "category": "source_code",
+        "sha256": "de58f544f2e9f68d7d9ed8517e2fdd665aaba3c2bff69d8e8c71c5cd7b70535c",
+        "file_size_bytes": 223,
+        "collected_at": "2026-12-17T20:42:33.688283+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\exception\\UsernameAlreadyTakenException.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\exception\\UsernameAlreadyTakenException.java",
+        "category": "source_code",
+        "sha256": "3567b984e1fe529111448087411ddb890c92017955bff1316c83870fdbcc828d",
+        "file_size_bytes": 211,
+        "collected_at": "2026-12-17T20:42:33.689282+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\exception\\UserNotActivatedException.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\exception\\UserNotActivatedException.java",
+        "category": "source_code",
+        "sha256": "4d471d6be656c61ac05fc3ae2ebfa890761c12548d0ec5971b29b754aff4e4ad",
+        "file_size_bytes": 361,
+        "collected_at": "2026-12-17T20:42:33.695274+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\model\\Account.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\model\\Account.java",
+        "category": "source_code",
+        "sha256": "854fc85fed33900b282e92aeff1dd5dfbbfda747169f6884ec4e056ef16f2d10",
+        "file_size_bytes": 2594,
+        "collected_at": "2026-12-17T20:42:33.705277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\model\\Authority.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\model\\Authority.java",
+        "category": "source_code",
+        "sha256": "fa0beb673d8a5afad8fc3c3f893d08322ad0d0c87ad2ebc50f2eb40eba8990d7",
+        "file_size_bytes": 1183,
+        "collected_at": "2026-12-17T20:42:33.713281+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\model\\PasswordResetToken.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\model\\PasswordResetToken.java",
+        "category": "source_code",
+        "sha256": "b433fb615d5e9b8d9ae94ca18fac1e2dfcaf3fddffcfa62e02774971bf9a2908",
+        "file_size_bytes": 1356,
+        "collected_at": "2026-12-17T20:42:33.723277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\model\\Transfer.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\model\\Transfer.java",
+        "category": "source_code",
+        "sha256": "dd9c9a1ed04623884686081f41bc38a6d0792ff79a4f7799c4f4a20a4480566e",
+        "file_size_bytes": 2679,
+        "collected_at": "2026-12-17T20:42:33.731276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\model\\TransferStatus.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\model\\TransferStatus.java",
+        "category": "source_code",
+        "sha256": "9b1448aa18963c7f90870b1105ab72e0df83d712fcc33dc30f1a494c062ca96f",
+        "file_size_bytes": 1334,
+        "collected_at": "2026-12-17T20:42:33.732277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\model\\TransferType.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\model\\TransferType.java",
+        "category": "source_code",
+        "sha256": "ad5925b0991fe753416c6bfa11d032ac3194774b274ea5c31f1c041b094c324e",
+        "file_size_bytes": 1276,
+        "collected_at": "2026-12-17T20:42:33.732277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\model\\User.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\model\\User.java",
+        "category": "source_code",
+        "sha256": "71ffbca797cbbc58eef9e593046995ca210ada3cbeb261dd958e951e57f26fb9",
+        "file_size_bytes": 4860,
+        "collected_at": "2026-12-17T20:42:33.741276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\repository\\AccountRepository.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\repository\\AccountRepository.java",
+        "category": "source_code",
+        "sha256": "77d0beba052c63b4882fd4cd1cea2bcec309aea4b1a2bae9883c3277b1c33c3b",
+        "file_size_bytes": 767,
+        "collected_at": "2026-12-17T20:42:33.745277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\repository\\AuthorityRepository.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\repository\\AuthorityRepository.java",
+        "category": "source_code",
+        "sha256": "69260aff07d5cffb0cce0a5f60f442395493c30742e9868c12d09febd413200d",
+        "file_size_bytes": 354,
+        "collected_at": "2026-12-17T20:42:33.749276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\repository\\PasswordResetTokenRepository.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\repository\\PasswordResetTokenRepository.java",
+        "category": "source_code",
+        "sha256": "91e3e7452a118f583009a31d289677927b81a2b61f074780256f143166b833cf",
+        "file_size_bytes": 426,
+        "collected_at": "2026-12-17T20:42:33.754277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\repository\\TransferRepository.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\repository\\TransferRepository.java",
+        "category": "source_code",
+        "sha256": "24f841d2ded19f4e723748be22964b6c3546cda749135ef0119a9c5551405f79",
+        "file_size_bytes": 2764,
+        "collected_at": "2026-12-17T20:42:33.761276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\repository\\TransferStatusRepository.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\repository\\TransferStatusRepository.java",
+        "category": "source_code",
+        "sha256": "400a02b48d521ea8a0729e69ae8e579240fea7de5e61b43fd6661a9e6028f954",
+        "file_size_bytes": 384,
+        "collected_at": "2026-12-17T20:42:33.765277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\repository\\TransferTypeRepository.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\repository\\TransferTypeRepository.java",
+        "category": "source_code",
+        "sha256": "60f54b5954c1c783c72dcd886dc9a4beb56253311d122de8ec6163feccdc77e5",
+        "file_size_bytes": 436,
+        "collected_at": "2026-12-17T20:42:33.770276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\repository\\UserRepository.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\repository\\UserRepository.java",
+        "category": "source_code",
+        "sha256": "f6cc42469a1bfde2ec4ea12b8a028f7e9340c89362964775ac30899b9e858057",
+        "file_size_bytes": 840,
+        "collected_at": "2026-12-17T20:42:33.774276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\security\\SecurityUtils.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\security\\SecurityUtils.java",
+        "category": "source_code",
+        "sha256": "2b526662b7d943ead1efbf9a806360a9a4a592ce3255afa2990ea8391fab75c0",
+        "file_size_bytes": 1517,
+        "collected_at": "2026-12-17T20:42:33.782277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\security\\UserModelDetailsService.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\security\\UserModelDetailsService.java",
+        "category": "source_code",
+        "sha256": "f81b5b76cb342e06575bd064424e8ba9bce94017b04d6a39f9700e82af7ee8f8",
+        "file_size_bytes": 4065,
+        "collected_at": "2026-12-17T20:42:33.789276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\service\\AuthService.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\service\\AuthService.java",
+        "category": "source_code",
+        "sha256": "0d52b9008fb1334209ccc83ab61148ca713553006fb99eaa69f5627eb67433f2",
+        "file_size_bytes": 2452,
+        "collected_at": "2026-12-17T20:42:33.796277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\service\\EmailService.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\service\\EmailService.java",
+        "category": "source_code",
+        "sha256": "14b2b468dce5999fa92f762ea06d9c36dd439dd244142a7434c9db30a2286895",
+        "file_size_bytes": 8821,
+        "collected_at": "2026-12-17T20:42:33.803276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\service\\MfaService.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\service\\MfaService.java",
+        "category": "source_code",
+        "sha256": "de3712151dc55c6ca65ae7536402c6489110791c71ee6cb47305086da5d610e5",
+        "file_size_bytes": 1461,
+        "collected_at": "2026-12-17T20:42:33.809276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\service\\PasswordResetService.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\service\\PasswordResetService.java",
+        "category": "source_code",
+        "sha256": "a8c02c972f4eccf8d9aac80f30963ec2a01a26ac184d17fbdcc116b54ee8da8c",
+        "file_size_bytes": 3664,
+        "collected_at": "2026-12-17T20:42:33.818277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\service\\TransferService.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\service\\TransferService.java",
+        "category": "source_code",
+        "sha256": "2ce015e8da3e357fa17110188a558959951625e0bd5874030f7d5c58d68349f4",
+        "file_size_bytes": 18228,
+        "collected_at": "2026-12-17T20:42:33.827276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\service\\UserDetailsServiceImpl.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\service\\UserDetailsServiceImpl.java",
+        "category": "source_code",
+        "sha256": "c1b7c230f38d5bd7bf4012b980ab030c9eb1f5f6a20ea91b45e0c0d09eafb458",
+        "file_size_bytes": 1762,
+        "collected_at": "2026-12-17T20:42:33.828276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\service\\UserService.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\service\\UserService.java",
+        "category": "source_code",
+        "sha256": "96c7fca442aa54a2c4c135263f84737ad7b73054d9547d25bf03f2aca143540f",
+        "file_size_bytes": 4839,
+        "collected_at": "2026-12-17T20:42:33.837277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\security\\handler\\JwtAccessDeniedHandler.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\security\\handler\\JwtAccessDeniedHandler.java",
+        "category": "source_code",
+        "sha256": "b6d4f5d0100fd7121531af074df8baccd5a105b5ff5d9d6ec70bb023c2efb4b1",
+        "file_size_bytes": 999,
+        "collected_at": "2026-12-17T20:42:33.844276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\security\\handler\\JwtAuthenticationEntryPoint.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\security\\handler\\JwtAuthenticationEntryPoint.java",
+        "category": "source_code",
+        "sha256": "a3b212adad1fc31c442d14856c4375878a5deef0ec48532e0c69c45f84e98c00",
+        "file_size_bytes": 1034,
+        "collected_at": "2026-12-17T20:42:33.852277+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\security\\jwt\\JwtAuthenticationFilter.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\security\\jwt\\JwtAuthenticationFilter.java",
+        "category": "source_code",
+        "sha256": "e98d297262c4aee508ff0c1d63c80b0102618ae84063334c0af6ab5b943dfcfc",
+        "file_size_bytes": 3054,
+        "collected_at": "2026-12-17T20:42:33.861276+00:00"
+    },
+    {
+        "source_path": "src\\main\\java\\com\\perscholas\\cashtran\\security\\jwt\\TokenProvider.java",
+        "evidence_path": "source_code\\src\\main\\java\\com\\perscholas\\cashtran\\security\\jwt\\TokenProvider.java",
+        "category": "source_code",
+        "sha256": "13af0b1f40b8cf44b8a4cd5bd68ee00e51df224602db329f8a1c3d744a649cc5",
+        "file_size_bytes": 10383,
+        "collected_at": "2026-12-17T20:42:33.868276+00:00"
+    },
+    {
+        "source_path": "src\\test\\resources\\application-test.properties",
+        "evidence_path": "tests\\src\\test\\resources\\application-test.properties",
+        "category": "tests",
+        "sha256": "32eec39bb8b65ff41eb9b0477460972ee53c75e0231d8bbc63b0ccb356843815",
+        "file_size_bytes": 289,
+        "collected_at": "2026-12-17T20:42:33.872278+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\controller\\AppControllerTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\controller\\AppControllerTest.java",
+        "category": "tests",
+        "sha256": "a75dc9e5fc20f5ba258ac86be9c4703a34f24b121b7ab9d893e5edfeedd11f2c",
+        "file_size_bytes": 20804,
+        "collected_at": "2026-12-17T20:42:33.878276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\controller\\AuthenticationControllerTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\controller\\AuthenticationControllerTest.java",
+        "category": "tests",
+        "sha256": "40c56b4852452fc8d39355e74a555a84b8ecc1b93277ecdb26f67f80feea2090",
+        "file_size_bytes": 6417,
+        "collected_at": "2026-12-17T20:42:33.884276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\controller\\GlobalExceptionHandlerTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\controller\\GlobalExceptionHandlerTest.java",
+        "category": "tests",
+        "sha256": "4ac6c41e0166a690494967b47836aafe31a2be7f1c617db208111bf74f200e07",
+        "file_size_bytes": 3208,
+        "collected_at": "2026-12-17T20:42:33.884276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\controller\\RootControllerTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\controller\\RootControllerTest.java",
+        "category": "tests",
+        "sha256": "a04c46f5b15dde9cc08be991378bfde775a133981ecfdbf195d28f360ce88675",
+        "file_size_bytes": 1214,
+        "collected_at": "2026-12-17T20:42:33.885276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\model\\LoginDTOTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\model\\LoginDTOTest.java",
+        "category": "tests",
+        "sha256": "1507d59068b1152cdcbcbc928f408e08023533e02b3204f7138003420c23b909",
+        "file_size_bytes": 912,
+        "collected_at": "2026-12-17T20:42:33.890277+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\repository\\DaoIntegrationTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\repository\\DaoIntegrationTest.java",
+        "category": "tests",
+        "sha256": "649499d0d5f28f2ac080b5e3a277e9aa480648e490c9a89a2c3a618a6dde3bce",
+        "file_size_bytes": 994,
+        "collected_at": "2026-12-17T20:42:33.896277+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\repository\\TestingDatabaseConfig.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\repository\\TestingDatabaseConfig.java",
+        "category": "tests",
+        "sha256": "421dda9dcc8d166ce4c55f65f962a2a7e487d449d0f97b51389dab625541f489",
+        "file_size_bytes": 3038,
+        "collected_at": "2026-12-17T20:42:33.905276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\security\\SecurityUtilsTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\security\\SecurityUtilsTest.java",
+        "category": "tests",
+        "sha256": "fe0a69b31fdf68c58a84fd215fbf3ab4335c39d35a7467cde51283e205a95de9",
+        "file_size_bytes": 1608,
+        "collected_at": "2026-12-17T20:42:33.905276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\service\\AuthServiceTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\service\\AuthServiceTest.java",
+        "category": "tests",
+        "sha256": "15ce322ee066d8011c672b38208ae4a8f20418db58b6e4fbd267cf92dbfe7fa6",
+        "file_size_bytes": 3229,
+        "collected_at": "2026-12-17T20:42:33.911276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\service\\EmailServiceTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\service\\EmailServiceTest.java",
+        "category": "tests",
+        "sha256": "86e73fbf05966499051ff09a9ee94dc684233afa0bbbd8827b121ad4f0995a7c",
+        "file_size_bytes": 10629,
+        "collected_at": "2026-12-17T20:42:33.917276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\service\\MfaServiceTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\service\\MfaServiceTest.java",
+        "category": "tests",
+        "sha256": "ac105016246f28b0fd3f0d5bb1f35f340abb480e5855d38bfc6b7685f4204ccd",
+        "file_size_bytes": 2024,
+        "collected_at": "2026-12-17T20:42:33.923276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\service\\PasswordResetServiceTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\service\\PasswordResetServiceTest.java",
+        "category": "tests",
+        "sha256": "bd0d8d1f369da35b547f31f0db0d464a4ded3d2a82e0ec9e54e1ea579edc5554",
+        "file_size_bytes": 6415,
+        "collected_at": "2026-12-17T20:42:33.929276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\service\\TransferServiceTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\service\\TransferServiceTest.java",
+        "category": "tests",
+        "sha256": "2c1b113a361af5a9ff3c6f632c1b3b6ba52142096ae22d50be4d59d9dd75eb29",
+        "file_size_bytes": 11835,
+        "collected_at": "2026-12-17T20:42:33.935276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\service\\UserDetailsServiceImplTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\service\\UserDetailsServiceImplTest.java",
+        "category": "tests",
+        "sha256": "a96f8c2f78021b233217f8b60a939e7cbf70074bdc33f0ab8bbc3c81c085eb32",
+        "file_size_bytes": 2089,
+        "collected_at": "2026-12-17T20:42:33.935276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\service\\UserServiceTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\service\\UserServiceTest.java",
+        "category": "tests",
+        "sha256": "537093737dc4a30a896c356731686c5614f88e91dd3f32676b05542d0a3d5255",
+        "file_size_bytes": 10286,
+        "collected_at": "2026-12-17T20:42:33.942276+00:00"
+    },
+    {
+        "source_path": "src\\test\\java\\com\\perscholas\\cashtran\\security\\jwt\\TokenProviderTest.java",
+        "evidence_path": "tests\\src\\test\\java\\com\\perscholas\\cashtran\\security\\jwt\\TokenProviderTest.java",
+        "category": "tests",
+        "sha256": "45c17dfeaca638aae024017cfd93262e51340ea4aba1fd7eef2c9f5bc2c60062",
+        "file_size_bytes": 1439,
+        "collected_at": "2026-12-17T20:42:33.948276+00:00"
+    }
+]

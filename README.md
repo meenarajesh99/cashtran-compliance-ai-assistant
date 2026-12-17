@@ -1,6 +1,6 @@
 ﻿# CashTran Compliance AI Assistant
 
-A local-first AI-powered compliance assessment assistant.
+Locally operated AI-powered compliance assessment application using cloud-hosted LLM inference through Groq.
 
 ## Technology Stack
 
